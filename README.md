@@ -33,3 +33,9 @@ bun run dev
 
 - 和风天气：https://dev.qweather.com/ (免费版即可)
 - 通义千问：https://dashscope.console.aliyun.com/
+
+<img width="1678" height="966" alt="image" src="https://github.com/user-attachments/assets/e1c5131b-fb57-47b1-b13f-3df4b055da89" />
+
+<img width="1398" height="988" alt="image" src="https://github.com/user-attachments/assets/fc6d1ccd-e3da-4bbe-97db-91b9a97d45cb" />
+
+
