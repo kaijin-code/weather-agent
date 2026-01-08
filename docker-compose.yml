@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  weather-agent:
+    build: .
+    container_name: weather-agent
+    ports:
+      - "7001:7001"
+    env_file:
+      - .env
+    environment:
+      - TZ=Asia/Shanghai
+    restart: unless-stopped
